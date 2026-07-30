@@ -1,0 +1,14 @@
+{
+  "name": "medroute",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cd medroute-app && npx expo start",
+    "web": "cd medroute-app && npx expo start --web",
+    "android": "cd medroute-app && npx expo start --android",
+    "ios": "cd medroute-app && npx expo start --ios"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3"
+  }
+}
